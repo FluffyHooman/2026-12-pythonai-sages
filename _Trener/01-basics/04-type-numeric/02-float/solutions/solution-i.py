@@ -1,0 +1,1 @@
+result = SPEED_LIMIT / kph

@@ -1,0 +1,6 @@
+result1 = DATA1.count(1)
+result2 = DATA2.count(1)
+result3 = DATA3.count(1)
+result4 = DATA4.count(1)
+result5 = DATA5.count(1)
+result6 = DATA6.count(1)

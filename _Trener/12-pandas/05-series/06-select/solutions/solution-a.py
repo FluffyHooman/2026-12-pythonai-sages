@@ -1,0 +1,1 @@
+result = DATA.head(n=1)

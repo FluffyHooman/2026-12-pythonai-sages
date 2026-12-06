@@ -1,0 +1,1 @@
+result = any(user['age']<18 for user in DATA)

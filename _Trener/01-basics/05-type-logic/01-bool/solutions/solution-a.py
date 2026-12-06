@@ -1,0 +1,3 @@
+result1 = True
+result2 = False
+result3 = True

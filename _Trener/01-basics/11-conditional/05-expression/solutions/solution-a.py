@@ -1,0 +1,1 @@
+result = 'junior' if AGE < 18 else 'senior'

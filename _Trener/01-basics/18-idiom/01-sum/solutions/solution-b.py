@@ -1,0 +1,1 @@
+result = sum(sum(row) for row in DATA)

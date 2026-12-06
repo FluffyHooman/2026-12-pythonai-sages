@@ -1,0 +1,7 @@
+result1 = DATA1.upper().replace('ULICA', '').strip().title().replace('Iii', 'III')
+result2 = DATA2.upper().replace('UL', '').strip().title().replace('Iii', 'III')
+result3 = DATA3.upper().replace('UL.', '').strip().title().replace('Iii', 'III')
+result4 = DATA4.upper().replace('UL.', '').strip().title().replace('3', 'III')
+result5 = DATA5.upper().replace('UL.', '').strip().title().replace('Iii', 'III')
+result6 = DATA6.upper().replace('\t', '').strip().title().replace('Iii', 'III')
+result7 = DATA7.upper().replace('\t', '').strip().title().replace('Iii', 'III')

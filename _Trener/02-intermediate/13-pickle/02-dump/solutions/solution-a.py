@@ -1,0 +1,1 @@
+result = pickle.dumps(DATA)

@@ -1,0 +1,1 @@
+result = Path(__file__).parent

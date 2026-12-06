@@ -1,0 +1,1 @@
+result = any(age<18 for fname,lname,age in DATA[1:])

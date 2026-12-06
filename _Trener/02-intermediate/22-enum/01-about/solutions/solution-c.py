@@ -1,0 +1,1 @@
+result = DATA is Color.RED

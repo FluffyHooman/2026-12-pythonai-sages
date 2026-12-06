@@ -1,0 +1,1 @@
+result = reduce(add, DATA)

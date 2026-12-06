@@ -1,0 +1,1 @@
+result.update(firstname='Bob', lastname='Blackthorn')

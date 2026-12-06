@@ -1,0 +1,1 @@
+result = pd.read_xml(DATA)

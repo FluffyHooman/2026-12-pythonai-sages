@@ -1,0 +1,5 @@
+result1 = ZoneInfo('America/Argentina/Buenos_Aires')
+result2 = ZoneInfo('Asia/Tokyo')
+result3 = ZoneInfo('Australia/Sydney')
+result4 = ZoneInfo('Pacific/Auckland')
+result5 = ZoneInfo('America/New_York')

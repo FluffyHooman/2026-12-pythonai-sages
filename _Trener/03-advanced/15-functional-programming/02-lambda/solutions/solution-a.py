@@ -1,0 +1,5 @@
+numbers = range(0,10)
+filtered = filter(lambda x: x % 2, numbers)
+mapped = map(lambda x: x ** 3, filtered)
+tupled = tuple(mapped)
+result = sum(tupled) / len(tupled)

@@ -1,0 +1,1 @@
+result = filter(isnumeric, DATA)

@@ -1,0 +1,1 @@
+result = open(FILE, mode='rt', encoding='cp1250')

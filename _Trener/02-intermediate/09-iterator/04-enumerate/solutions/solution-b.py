@@ -1,0 +1,1 @@
+result = {i:name for i,name in enumerate(DATA)}

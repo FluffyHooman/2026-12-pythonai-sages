@@ -1,0 +1,16 @@
+---
+url: https://python3.info/advanced/decorator/decorator-method.html
+---
+
+# Decorator Method
+* `MyClass` is a class containing decorator
+* `mydecorator` is a decorator name
+* `myfunction` is a function name
+* `func` is a reference to function which is being decorated
+
+```pycon
+
+
+
+```
+

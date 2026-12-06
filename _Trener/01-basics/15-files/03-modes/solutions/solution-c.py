@@ -1,0 +1,1 @@
+result = open(FILE, mode='rt')

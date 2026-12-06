@@ -1,0 +1,1 @@
+result = map(parse, DATA.splitlines())

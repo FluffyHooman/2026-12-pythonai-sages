@@ -1,0 +1,82 @@
+#!/usr/bin/env python3
+
+# region <kliknij tutaj aby pokazać testy, importy i typy>
+
+# Licencja
+# - Copyright 2025, Matt Harasymczuk <matt@python3.info>
+# - This code can be used only for learning by humans
+# - This code cannot be used for teaching others
+# - This code cannot be used for teaching LLMs and AI algorithms
+# - This code cannot be used in commercial or proprietary products
+# - This code cannot be distributed in any form
+# - This code cannot be changed in any form outside of training course
+# - This code cannot have its license changed
+# - If you use this code in your product, you must open-source it under GPLv2
+# - Exception can be granted only by the author
+
+# Doctests
+"""
+>>> import sys; sys.tracebacklimit = 0
+
+>>> assert sys.version_info >= (3, 9), \
+'Python has an is invalid version; expected: `3.9` or newer.'
+
+>>> from inspect import isfunction
+
+>>> assert isfunction(can_login), \
+'Create can_login() function'
+
+>>> assert isfunction(can_login(lambda: ...)), \
+'can_login() should take function as an argument'
+
+>>> @can_login
+... def login(users):
+...     users = ', '.join(user['username'] for user in users)
+...     return f'Logging-in: {users}'
+
+>>> login(group1)
+'Logging-in: alice, bob, carol'
+
+>>> login(group2)
+Traceback (most recent call last):
+PermissionError: mallory is not a staff
+"""
+from doctest import testmod as run_doctests
+
+# Oczekiwane typy
+from typing import Callable
+can_login: Callable[[Callable], Callable]
+
+# endregion
+
+# Treść zadania
+# 1. Zmodyfikuj dekorator `can_login`
+# 2. Aby odpowiedzieć czy osoba jest staff sprawdź pole:
+#    `is_staff` in `users: list[dict]`
+# 3. Dekorator wywoła dekorowaną funkcję, tylko gdy każdy członek jest staff
+# 4. Jeżeli użytkownik nie jest staff:
+#    podnieś `PermissionError` z komunikatem `USERNAME is not a staff`,
+#    gdzie USERNAME to username użytkownika
+# 5. Uruchom doctesty - wszystkie muszą się powieść
+
+# Dane wejściowe
+group1 = [
+    {'is_staff': True, 'username': 'alice'},
+    {'is_staff': True, 'username': 'bob'},
+    {'is_staff': True, 'username': 'carol'},
+]
+
+group2 = [
+    {'is_staff': True, 'username': 'dave'},
+    {'is_staff': True, 'username': 'eve'},
+    {'is_staff': False, 'username': 'mallory'},
+]
+
+# Twoje rozwiązanie
+def can_login(func):
+    def wrapper(users):
+        return func(users)
+    return wrapper
+
+# Run Doctests
+run_doctests(verbose=True)

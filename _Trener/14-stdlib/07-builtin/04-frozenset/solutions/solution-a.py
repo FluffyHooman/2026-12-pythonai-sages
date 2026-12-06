@@ -1,0 +1,5 @@
+result1 = frozenset({1, 2, 3})
+result2 = frozenset({1.1, 2.2, 3.3})
+result3 = frozenset({'a', 'b', 'c'})
+result4 = frozenset({True, False})
+result5 = frozenset({1, 2.2, True, 'a'})

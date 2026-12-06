@@ -1,0 +1,1 @@
+logging.debug('My message')

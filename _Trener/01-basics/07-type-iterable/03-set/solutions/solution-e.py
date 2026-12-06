@@ -1,0 +1,1 @@
+result = 'Mallory' in DATA

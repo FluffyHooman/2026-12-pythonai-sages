@@ -1,0 +1,1 @@
+firstname, lastname, _ = DATA

@@ -1,0 +1,1 @@
+result = DATA.sample(frac=1.00)

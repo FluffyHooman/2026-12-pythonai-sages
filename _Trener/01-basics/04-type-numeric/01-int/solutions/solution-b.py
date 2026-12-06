@@ -1,0 +1,1 @@
+result = PERIOD // YEAR

@@ -1,0 +1,1 @@
+result = logging.getLogger(__name__)

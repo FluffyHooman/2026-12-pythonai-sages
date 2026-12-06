@@ -1,0 +1,1 @@
+result = r'[^a-zA-Z]'

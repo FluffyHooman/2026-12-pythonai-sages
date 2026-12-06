@@ -1,0 +1,1 @@
+result = SCREEN_WIDTH // IMG_WIDTH

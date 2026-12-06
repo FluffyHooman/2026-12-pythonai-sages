@@ -1,0 +1,7 @@
+result1 = ZoneInfo('UTC')
+result2 = ZoneInfo('GMT')
+result3 = ZoneInfo('Etc/GMT+0')
+result4 = ZoneInfo('Europe/London')
+result5 = ZoneInfo('Greenwich')
+result6 = ZoneInfo('Universal')
+result7 = ZoneInfo('Zulu')

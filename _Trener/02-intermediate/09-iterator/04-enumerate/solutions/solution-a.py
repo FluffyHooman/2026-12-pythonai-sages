@@ -1,0 +1,1 @@
+result = dict(enumerate(DATA))

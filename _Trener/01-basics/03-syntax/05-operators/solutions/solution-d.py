@@ -1,0 +1,1 @@
+result = NUMBER % 2 == 0

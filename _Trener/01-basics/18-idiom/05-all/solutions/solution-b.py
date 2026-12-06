@@ -1,0 +1,1 @@
+result = all(all(row) for row in DATA)

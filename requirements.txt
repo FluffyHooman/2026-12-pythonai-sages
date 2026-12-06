@@ -1,0 +1,130 @@
+## All trainings
+pip>=26.3
+tzdata>=2026.6
+
+## Python/F
+# no additional requirements
+
+## Python/MID
+# no additional requirements
+
+## Python/ADV
+# no additional requirements
+
+## Python/HTTP
+# pip
+# django
+# django-ninja
+# tzdata
+# Pillow
+# fastapi
+# uvicorn
+# pydantic
+# sqlalchemy
+# aiosqlite
+# alembic
+# bcrypt
+# passlib[bcrypt]
+# python-jose[cryptography]
+# python-multipart
+# requests
+# httpx
+
+## Python/OPT
+# mypy
+# memray  # macOS and Linux only
+# memory-profiler
+# setuptools
+# matplotlib
+# iPython
+# numba
+
+## Python/TDD
+# pytest
+# coverage
+# behave
+
+## Python/DJANGO
+# pip
+# tzdata
+# IPython
+# Pillow
+# django
+# django-ninja
+# django-debug-toolbar
+# django-extensions
+# pydotplus
+# brew install graphviz
+# https://graphviz.org/download/
+
+## Python/CICD
+# autopep8
+# bandit
+# behave
+# black
+# coverage
+# eradicate
+# flake8
+# isort
+# mccabe
+# mutmut
+# mypy
+# pycodestyle
+# pydocstyle
+# pyflakes
+# pylama[all]
+# pylint
+# radon
+# rope
+# ruff
+# vulture
+# yapf
+
+## Python/NUMPY
+# numpy
+# matplotlib
+# requests
+# IPython
+
+## Python/PANDAS
+# pandas>=3.0.4
+# matplotlib>=3.11.0
+# numpy>=2.5.0
+# pyarrow>=24.0.0
+# SQLAlchemy
+# IPython
+# beautifulsoup4
+# html5lib
+# jupyter
+# jupyterlab
+# lxml
+# openpyxl
+# requests
+# scipy
+# tabula-py
+# xlrd
+## cudf.pandas  # %load_ext cudf.pandas
+## pyrosm
+## geopandas
+
+## Python/ML
+# IPython
+# jupyter
+# jupyterlab
+# numpy
+# pandas
+# matplotlib
+# requests
+# lxml
+# html5lib
+# beautifulsoup4
+# xlrd
+# scipy
+# scikit-learn
+# statsmodels
+# seaborn
+# bokeh
+# tensorflow
+# pytorch
+# keras
+# openpyxl

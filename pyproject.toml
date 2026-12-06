@@ -1,0 +1,168 @@
+[project]
+name = "training"
+description = "Python Training Course"
+version = "1.0.0"
+requires-python = ">=3.13"
+authors = [{name = "Matt Harasymczuk", email = "matt@python3.info"}]
+readme = "README.md"
+license-files = ["LICENSE.md", "*/AUTHORS.txt"]
+
+keywords = [
+    "python",
+    "data science",
+    "machine learning",
+    "artificial intelligence",
+]
+
+classifiers = [
+    "License :: Free For Educational Use",
+    "License :: Free for non-commercial use",
+    "Natural Language :: English",
+    "Natural Language :: Polish",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+]
+
+dependencies = [
+    "pip>=26.3",
+    "tzdata>=2026.6",
+]
+
+[project.optional-dependencies]
+mid = []
+
+adv = [
+    "mypy",
+    "setuptools",
+]
+
+http = [
+    "django",
+    "django-ninja",
+    "Pillow",
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "sqlalchemy",
+    "aiosqlite",
+    "alembic",
+    "bcrypt",
+    "passlib[bcrypt]",
+    "python-jose[cryptography]",
+    "python-multipart",
+    "requests",
+    "httpx",
+]
+
+opt = [
+    "memray; os_name == 'darwin' or os_name == 'linux'",
+    "mypy",
+    "memory-profiler",
+    "setuptools",
+    "matplotlib",
+    "ipython",
+    "numba",
+]
+
+tdd = [
+    "pytest",
+    "coverage",
+    "behave",
+]
+
+django = [
+    "ipython",
+    "pillow",
+    "django",
+    "django-ninja",
+    "django-debug-toolbar",
+    "django-extensions",
+    "pydotplus",
+]
+
+cicd = [
+    "autopep8",
+    "bandit",
+    "behave",
+    "black",
+    "coverage",
+    "eradicate",
+    "flake8",
+    "isort",
+    "mccabe",
+    "mutmut",
+    "mypy",
+    "pycodestyle",
+    "pydocstyle",
+    "pyflakes",
+    "pylama[all]",
+    "pylint",
+    "radon",
+    "rope",
+    "ruff",
+    "vulture",
+    "yapf",
+]
+
+numpy = [
+    "numpy",
+    "matplotlib",
+    "requests",
+    "ipython",
+]
+
+pandas = [
+    "numpy>=2.5.0",
+    "pandas>=3.0.4",
+    "matplotlib>=3.11.0",
+    "pyarrow>=24.0.0",
+    "SQLAlchemy",
+    "ipython",
+    "beautifulsoup4",
+    "html5lib",
+    "jupyter",
+    "jupyterlab",
+    "lxml",
+    "openpyxl",
+    "requests",
+    "scipy",
+    "tabula-py",
+    "xlrd",
+]
+
+geopandas = [
+    # "cudf.pandas", # %load_ext cudf.pandas
+    "geopandas",
+    "pyrosm",
+]
+
+ml = [
+    "ipython",
+    "jupyter",
+    "jupyterlab",
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "requests",
+    "lxml",
+    "html5lib",
+    "beautifulsoup4",
+    "xlrd",
+    "scipy",
+    "scikit-learn",
+    "statsmodels",
+    "seaborn",
+    "bokeh",
+    "tensorflow",
+    "torch",
+    "keras",
+    "openpyxl",
+]
+
+[project.urls]
+Homepage = "https://python3.info"
+Repository = "https://github.com/python3-info"

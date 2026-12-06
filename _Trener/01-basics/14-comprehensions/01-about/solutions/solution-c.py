@@ -1,0 +1,1 @@
+result = [x.upper() for x in DATA]

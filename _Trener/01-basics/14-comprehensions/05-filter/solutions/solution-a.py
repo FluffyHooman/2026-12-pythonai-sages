@@ -1,0 +1,1 @@
+result = [x for x in DATA if x % 2 == 0]

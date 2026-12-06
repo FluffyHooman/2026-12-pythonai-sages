@@ -1,0 +1,1 @@
+result = pd.read_csv(DATA, index_col='email')

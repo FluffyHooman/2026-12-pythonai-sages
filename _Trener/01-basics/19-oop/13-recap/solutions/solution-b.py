@@ -1,0 +1,2 @@
+mark = Astronaut()
+nasa = SpaceAgency()

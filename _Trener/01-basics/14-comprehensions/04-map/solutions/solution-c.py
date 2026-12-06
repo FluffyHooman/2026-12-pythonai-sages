@@ -1,0 +1,1 @@
+result = [str(x) for x in DATA]

@@ -1,0 +1,1 @@
+result = {f'{i}':month for i,month in enumerate(DATA, start=1)}

@@ -1,0 +1,1 @@
+result = DATA.get('email', 'n/a')

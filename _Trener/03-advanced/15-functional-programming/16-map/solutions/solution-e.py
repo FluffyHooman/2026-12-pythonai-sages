@@ -1,0 +1,1 @@
+result = map(date.fromisoformat, DATA)

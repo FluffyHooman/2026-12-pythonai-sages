@@ -1,0 +1,1 @@
+result = chain(DATA1, DATA2)

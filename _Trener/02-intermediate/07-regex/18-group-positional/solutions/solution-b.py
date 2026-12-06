@@ -1,0 +1,1 @@
+result = r'(\d+) hours (\d+) minutes'

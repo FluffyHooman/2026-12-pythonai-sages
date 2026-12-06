@@ -1,0 +1,1 @@
+result = int(input('Type your age: '))

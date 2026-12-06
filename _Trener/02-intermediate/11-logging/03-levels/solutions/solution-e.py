@@ -1,0 +1,1 @@
+logging.critical('My message')

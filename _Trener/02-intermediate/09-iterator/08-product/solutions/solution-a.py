@@ -1,0 +1,1 @@
+result = product(FIRSTNAMES, LASTNAMES, AGES)
