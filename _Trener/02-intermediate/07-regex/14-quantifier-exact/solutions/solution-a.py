@@ -1,1 +1,0 @@
-result = r'\b\d{4}\b'

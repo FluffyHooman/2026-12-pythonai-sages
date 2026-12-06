@@ -1,1 +1,0 @@
-result = min(min(row) for row in DATA)

@@ -1,1 +1,0 @@
-result = date.today()

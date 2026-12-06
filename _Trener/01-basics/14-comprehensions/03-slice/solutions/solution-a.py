@@ -1,1 +1,0 @@
-result = [row['age'] for row in DATA]

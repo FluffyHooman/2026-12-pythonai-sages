@@ -1,1 +1,0 @@
-result = DATA.sample(n=3)

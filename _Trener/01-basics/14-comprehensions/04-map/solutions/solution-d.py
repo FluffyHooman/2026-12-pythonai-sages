@@ -1,1 +1,0 @@
-result = ','.join(str(x) for x in DATA)

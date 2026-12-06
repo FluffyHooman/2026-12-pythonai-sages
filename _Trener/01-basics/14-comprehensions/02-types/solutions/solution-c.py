@@ -1,1 +1,0 @@
-result = {i:month for i,month in DATA}

@@ -1,1 +1,0 @@
-result = map(float, DATA)

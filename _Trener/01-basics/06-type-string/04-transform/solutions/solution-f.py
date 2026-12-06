@@ -1,1 +1,0 @@
-result = DATA1.casefold() == DATA2.casefold()

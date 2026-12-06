@@ -1,1 +1,0 @@
-result = PL.get(letter, letter)

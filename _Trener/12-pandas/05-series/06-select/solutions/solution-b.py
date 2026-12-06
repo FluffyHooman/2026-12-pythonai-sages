@@ -1,1 +1,0 @@
-result = DATA.tail(n=5)

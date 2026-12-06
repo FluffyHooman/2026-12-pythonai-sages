@@ -1,1 +1,0 @@
-result = Product.objects.all().update(price=F('price') - 10)

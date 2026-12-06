@@ -1,1 +1,0 @@
-ip, *hosts = DATA.split()

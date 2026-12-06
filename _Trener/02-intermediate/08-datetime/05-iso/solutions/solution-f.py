@@ -1,1 +1,0 @@
-result = time.fromisoformat(DATA)

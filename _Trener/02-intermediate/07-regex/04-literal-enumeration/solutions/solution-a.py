@@ -1,1 +1,0 @@
-result = r'[abcABC012]'

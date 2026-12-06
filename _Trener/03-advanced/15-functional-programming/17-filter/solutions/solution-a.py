@@ -1,1 +1,0 @@
-result = filter(even, DATA)

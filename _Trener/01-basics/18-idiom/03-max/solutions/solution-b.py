@@ -1,1 +1,0 @@
-result = max(DATA, default=None)

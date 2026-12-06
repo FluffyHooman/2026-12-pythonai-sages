@@ -1,1 +1,0 @@
-result = datetime.now().time()

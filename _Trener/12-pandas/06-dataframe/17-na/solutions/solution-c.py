@@ -1,1 +1,0 @@
-result = DATA.dropna(how='all', axis='columns')

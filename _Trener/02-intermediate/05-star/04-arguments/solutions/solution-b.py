@@ -1,1 +1,0 @@
-result = [User(*row) for row in DATA[1:]]

@@ -1,1 +1,0 @@
-result = Customer.objects.create(firstname='John', lastname='Doe')

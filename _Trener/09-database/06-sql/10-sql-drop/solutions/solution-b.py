@@ -1,5 +1,0 @@
-result = """
-
-DROP TABLE `contacts`
-
-"""

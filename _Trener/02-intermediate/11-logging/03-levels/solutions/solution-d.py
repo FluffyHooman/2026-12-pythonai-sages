@@ -1,1 +1,0 @@
-logging.error('My message')

@@ -1,1 +1,0 @@
-result = pd.Series(DATA)

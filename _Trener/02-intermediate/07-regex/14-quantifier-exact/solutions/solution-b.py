@@ -1,1 +1,0 @@
-result = r'\b[A-Z]{3}\b'

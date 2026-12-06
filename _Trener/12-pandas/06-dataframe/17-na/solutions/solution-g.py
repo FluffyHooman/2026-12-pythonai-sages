@@ -1,1 +1,0 @@
-result = DATA['age'].interpolate(method='polynomial', order=2)

@@ -1,1 +1,0 @@
-result = pickle.loads(DATA)

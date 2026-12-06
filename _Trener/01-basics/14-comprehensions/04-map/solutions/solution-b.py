@@ -1,1 +1,0 @@
-result = [round(x,2) for x in DATA]

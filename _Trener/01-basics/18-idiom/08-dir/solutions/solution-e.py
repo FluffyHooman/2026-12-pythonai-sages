@@ -1,1 +1,0 @@
-result = [x for x in dir(alice) if not x.startswith('_') and callable(getattr(alice, x))]

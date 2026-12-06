@@ -1,1 +1,0 @@
-result = pd.read_json(DATA, storage_options=HEADERS)

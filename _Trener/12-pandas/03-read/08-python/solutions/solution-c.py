@@ -1,1 +1,0 @@
-result = pd.DataFrame(DATA[1:], columns=DATA[0])

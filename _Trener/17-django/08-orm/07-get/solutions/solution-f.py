@@ -1,1 +1,0 @@
-result = Customer.objects.latest('created_date')

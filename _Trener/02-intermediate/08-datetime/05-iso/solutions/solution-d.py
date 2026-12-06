@@ -1,1 +1,0 @@
-result = datetime.fromisoformat(DATA)

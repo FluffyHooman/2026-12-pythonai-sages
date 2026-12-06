@@ -1,1 +1,0 @@
-result = DATA.pop('age')

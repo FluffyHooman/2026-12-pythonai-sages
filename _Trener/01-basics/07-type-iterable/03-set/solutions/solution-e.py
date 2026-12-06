@@ -1,1 +1,0 @@
-result = 'Mallory' in DATA

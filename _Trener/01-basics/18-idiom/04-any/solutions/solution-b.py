@@ -1,1 +1,0 @@
-result = any(any(row) for row in DATA)

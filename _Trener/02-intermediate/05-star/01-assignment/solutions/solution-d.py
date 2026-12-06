@@ -1,1 +1,0 @@
-header, *rows = DATA

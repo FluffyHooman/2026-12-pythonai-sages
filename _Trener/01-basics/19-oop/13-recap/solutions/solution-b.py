@@ -1,2 +1,0 @@
-mark = Astronaut()
-nasa = SpaceAgency()

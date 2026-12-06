@@ -1,1 +1,0 @@
-result = reduce(or_, DATA)

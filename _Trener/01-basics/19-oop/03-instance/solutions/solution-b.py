@@ -1,2 +1,0 @@
-alice = User()
-bob = Admin()

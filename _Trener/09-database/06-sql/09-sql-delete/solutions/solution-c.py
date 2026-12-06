@@ -1,5 +1,0 @@
-result = """
-
-DELETE FROM `contacts`
-
-"""

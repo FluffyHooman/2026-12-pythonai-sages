@@ -1,1 +1,0 @@
-result = (say_hello, say_goodbye)

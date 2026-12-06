@@ -1,1 +1,0 @@
-result = min(len(DATA1), len(DATA2))

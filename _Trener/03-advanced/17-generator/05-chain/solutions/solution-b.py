@@ -1,1 +1,0 @@
-result = chain(data1(), data2())

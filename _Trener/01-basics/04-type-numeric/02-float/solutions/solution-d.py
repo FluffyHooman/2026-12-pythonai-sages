@@ -1,1 +1,0 @@
-result = PRICE * (1+TAX)

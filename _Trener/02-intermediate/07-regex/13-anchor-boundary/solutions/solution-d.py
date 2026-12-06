@@ -1,1 +1,0 @@
-result = r'\b[a-z][a-z][a-z]\B'

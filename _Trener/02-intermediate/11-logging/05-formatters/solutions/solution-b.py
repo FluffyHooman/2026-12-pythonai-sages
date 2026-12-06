@@ -1,1 +1,0 @@
-logging.basicConfig(format="{asctime}, {levelname}, {message}", style='{')

@@ -1,1 +1,0 @@
-result.sort(reverse=True)

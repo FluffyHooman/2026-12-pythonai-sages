@@ -1,1 +1,0 @@
-result.insert(0, 'Mallory')

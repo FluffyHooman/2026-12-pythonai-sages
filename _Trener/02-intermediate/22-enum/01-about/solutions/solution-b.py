@@ -1,1 +1,0 @@
-result = Color('#FF0000')

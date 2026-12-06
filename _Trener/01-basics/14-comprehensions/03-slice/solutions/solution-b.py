@@ -1,1 +1,0 @@
-result = [row[-1] for row in DATA[1:]]

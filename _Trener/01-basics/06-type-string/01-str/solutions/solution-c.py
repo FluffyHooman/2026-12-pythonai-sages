@@ -1,1 +1,0 @@
-result = 'He said: "It\'s Monty Python"'

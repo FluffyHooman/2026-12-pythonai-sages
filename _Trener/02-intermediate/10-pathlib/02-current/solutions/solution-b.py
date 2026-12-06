@@ -1,1 +1,0 @@
-result = Path(__file__)

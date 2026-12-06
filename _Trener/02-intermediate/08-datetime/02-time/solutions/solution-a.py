@@ -1,1 +1,0 @@
-result = time(6, 7)

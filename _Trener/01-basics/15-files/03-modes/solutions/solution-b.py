@@ -1,1 +1,0 @@
-result = open(FILE, mode='at')

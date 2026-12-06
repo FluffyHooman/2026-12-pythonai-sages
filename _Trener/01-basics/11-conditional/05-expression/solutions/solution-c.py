@@ -1,1 +1,0 @@
-result = True if 0 <= NUMBER < 10 else False

@@ -1,1 +1,0 @@
-result = hex(id(alice))

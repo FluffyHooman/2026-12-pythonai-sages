@@ -1,1 +1,0 @@
-result = DATA.annotate(fullname=Concat(F('firstname'), Value(' '), F('lastname'))).values('fullname')

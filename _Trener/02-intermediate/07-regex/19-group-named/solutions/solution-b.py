@@ -1,1 +1,0 @@
-result = r'(?P<hours>\d+) hours (?P<minutes>\d+) minutes'

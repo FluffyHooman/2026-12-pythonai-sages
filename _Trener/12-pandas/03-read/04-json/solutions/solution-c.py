@@ -1,1 +1,0 @@
-result = pd.read_json(DATA, compression='infer')

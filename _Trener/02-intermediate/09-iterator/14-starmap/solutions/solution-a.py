@@ -1,1 +1,0 @@
-result = starmap(User, DATA[1:])

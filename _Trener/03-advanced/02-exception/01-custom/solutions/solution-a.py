@@ -1,2 +1,0 @@
-class NegativeKelvinError(Exception):
-    pass

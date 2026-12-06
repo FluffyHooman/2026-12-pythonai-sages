@@ -1,1 +1,0 @@
-logging.critical('My message')

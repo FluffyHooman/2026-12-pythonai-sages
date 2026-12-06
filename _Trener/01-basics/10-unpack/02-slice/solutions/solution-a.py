@@ -1,6 +1,0 @@
-result1 = DATA1[6:]
-result2 = DATA2[:-5]
-result3 = DATA3[9:-8]
-result4 = DATA4[:-1]
-result5 = DATA5[:-1]
-result6 = DATA6[:-1]

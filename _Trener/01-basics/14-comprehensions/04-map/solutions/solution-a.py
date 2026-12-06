@@ -1,1 +1,0 @@
-result = [float(x) for x in DATA]

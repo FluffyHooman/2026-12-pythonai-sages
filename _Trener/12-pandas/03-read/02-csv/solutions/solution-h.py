@@ -1,1 +1,0 @@
-result = pd.read_csv(DATA, compression='zip')
