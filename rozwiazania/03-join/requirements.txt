@@ -1,5 +1,0 @@
-pandas
-lxml
-matplotlib
-html5lib
-beautifulsoup4
